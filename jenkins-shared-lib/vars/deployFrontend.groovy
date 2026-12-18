@@ -63,12 +63,6 @@ def call(Map config) {
   pipeline {
     agent { label 'worker' }
 
-    options {
-      timeout(time: 40, unit: 'MINUTES')
-      disableConcurrentBuilds()
-      timestamps()
-    }
-
     stages {
 
       // ── STEP 1: Checkout code ──────────────────────────────────────────
