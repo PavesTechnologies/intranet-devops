@@ -24,7 +24,7 @@ spec:
       serviceAccountName: paves-service-account
       containers:
         - name: xms
-          image: 743737183908.dkr.ecr.ap-south-1.amazonaws.com/paves/xms-dev:dev-2a4dce7
+          image: 743737183908.dkr.ecr.ap-south-1.amazonaws.com/paves/xms-dev:dev-bd54f1a
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
